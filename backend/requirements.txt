@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-socketio
+python-socketio
+openai
+pandas
+openpyxl
+xlrd
+numpy
+python-dotenv
+
